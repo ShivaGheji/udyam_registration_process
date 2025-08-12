@@ -23,7 +23,7 @@ Replicates Steps 1-2 of the Udyam registration form (Aadhaar + OTP, PAN validati
 6. Scraper: `cd scraper`, `npm install`, `node src/scraper.js` (Phase 2)
 7. Env files: See `.env.local` (frontend), `.env` (backend).
 
-## Form Schema
+## Form Schemaa
 
 See `formSchema.json` for detailed field structure (Aadhaar, PAN, validations).
 
