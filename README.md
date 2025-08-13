@@ -29,6 +29,5 @@ See `formSchema.json` for detailed field structure (Aadhaar, PAN, validations).
 
 ## Next Steps
 
-- Phase 2: Scrape form to refine schema.
-- Phase 3: Build responsive UI with Tailwind, react-datepicker.
-- Phase 4: Implement API and database storage.
+- Step 3: Build responsive UI with Tailwind, react-datepicker.
+- Step 4: Implement API and database storage.
